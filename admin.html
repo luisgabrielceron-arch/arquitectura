@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin | Estudio de Arquitectura (Local)</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/admin.css">
+</head>
+<body class="admin-body">
+    <!-- Login Section -->
+    <div id="login-section" class="admin-container">
+        <form id="login-form" class="admin-form">
+            <h2 class="admin-title">Panel Local</h2>
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" id="login-email" required placeholder="admin@estudioa.com">
+            </div>
+            <div class="form-group">
+                <label>Contraseña</label>
+                <input type="password" id="login-password" required placeholder="admin123">
+            </div>
+            <button type="submit" class="button">Entrar</button>
+            <p id="login-error" class="error-msg"></p>
+        </form>
+    </div>
+
+    <!-- Admin Panel Section -->
+    <div id="admin-panel" class="admin-container" style="display: none;">
+        <header class="admin-header">
+            <h1>Panel de Control Local</h1>
+            <div class="admin-header-actions">
+                <span id="user-email"></span>
+                <button id="logout-btn" class="button button--small">Cerrar Sesión</button>
+            </div>
+        </header>
+
+        <div class="admin-grid">
+            <aside class="admin-sidebar">
+                <button class="admin-nav-btn active" data-target="edit-texts">Textos</button>
+                <button class="admin-nav-btn" data-target="manage-projects">Proyectos</button>
+                <button class="admin-nav-btn" data-target="manage-users">Usuarios</button>
+            </aside>
+
+            <main class="admin-content">
+                <!-- Section: Edit Texts -->
+                <section id="edit-texts" class="admin-section">
+                    <h2>Editar Contenidos</h2>
+                    <form id="texts-form" class="admin-form">
+                        <div class="form-group"><label>Hero: Título</label><input type="text" id="field-hero_title"></div>
+                        <div class="form-group"><label>Hero: Descripción</label><textarea id="field-hero_description"></textarea></div>
+                        <div class="form-group">
+                            <label>Hero: Imagen</label>
+                            <input type="text" id="field-hero_image" placeholder="URL de la imagen">
+                            <input type="file" id="file-hero_image" accept="image/*">
+                        </div>
+                        <hr>
+                        <div class="form-group">
+                            <label>Sobre el Estudio: Título</label>
+                            <input type="text" id="field-about_title">
+                        </div>
+                        <div class="form-group">
+                            <label>Sobre el Estudio: Descripción</label>
+                            <textarea id="field-about_description"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label>Sobre el Estudio: Filosofía</label>
+                            <textarea id="field-about_philosophy"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label>Sobre el Estudio: Imagen</label>
+                            <input type="text" id="field-about_image" placeholder="URL de la imagen">
+                            <input type="file" id="file-about_image" accept="image/*">
+                        </div>
+                        <hr>
+                        <div class="form-group"><label>Email de Contacto</label><input type="email" id="field-contact_email"></div>
+                        <button type="submit" class="button">Guardar Cambios</button>
+                    </form>
+                </section>
+
+                <!-- Section: Manage Projects -->
+                <section id="manage-projects" class="admin-section" style="display: none;">
+                    <div class="section-header">
+                        <h2>Proyectos</h2>
+                        <button id="add-project-btn" class="button button--small">+ Nuevo</button>
+                    </div>
+                    <div id="admin-projects-list" class="admin-projects-list"></div>
+                </section>
+
+                <!-- Section: Manage Users -->
+                <section id="manage-users" class="admin-section" style="display: none;">
+                    <h2>Gestionar Administradores</h2>
+                    <form id="user-form" class="admin-form">
+                        <div class="form-group"><label>Nuevo Email</label><input type="email" id="new-user-email" required></div>
+                        <div class="form-group"><label>Nueva Contraseña</label><input type="password" id="new-user-password" required></div>
+                        <button type="submit" class="button">Crear Administrador</button>
+                    </form>
+                    <div id="users-list" style="margin-top: 2rem;"></div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <!-- Project Modal -->
+    <div id="project-modal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <h3 id="modal-title">Proyecto</h3>
+            <form id="project-form" class="admin-form">
+                <input type="hidden" id="project-id">
+                <div class="form-group"><label>Título</label><input type="text" id="project-title" required></div>
+                <div class="form-group"><label>Ubicación</label><input type="text" id="project-location"></div>
+                <div class="form-group"><label>Año</label><input type="text" id="project-year"></div>
+                <div class="form-group"><label>Tipo</label><input type="text" id="project-type"></div>
+                <div class="form-group">
+                    <label>Imagen</label>
+                    <input type="file" id="project-image-file" accept="image/*">
+                    <input type="text" id="project-image-url" placeholder="O pega una URL">
+                </div>
+                <div class="modal-actions">
+                    <button type="submit" class="button">Guardar</button>
+                    <button type="button" id="close-modal" class="button button--outline">Cancelar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="scripts/admin_local.js"></script>
+</body>
+</html>

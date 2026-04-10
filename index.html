@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Estudio de Arquitectura Moderna - Portafolio de proyectos residenciales y comerciales con un enfoque minimalista.">
+    <meta name="keywords" content="arquitectura, diseño, minimalismo, portafolio, residencial, comercial">
+    <meta name="author" content="Estudio de Arquitectura">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Estudio de Arquitectura | Portafolio">
+    <meta property="og:description" content="Proyectos de arquitectura moderna y minimalista.">
+    <!-- Removida referencia a assets/images/hero-og.jpg -->
+
+    <title>Estudio de Arquitectura | Minimalismo y Diseño</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles/main.css">
+
+    <!-- Supabase SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">ESTUDIO<span>A</span></a>
+            
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link active-link">Inicio</a></li>
+                    <li class="nav__item"><a href="#projects" class="nav__link">Proyectos</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">Estudio</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Contacto</a></li>
+                    <li class="nav__item"><a href="admin.html" class="nav__link nav__link--admin">Login</a></li>
+                </ul>
+                <div class="nav__close" id="nav-close">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </div>
+            </div>
+
+            <div class="nav__toggle" id="nav-toggle">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <div class="hero__container container">
+                <div class="hero__data">
+                    <h1 class="hero__title reveal" id="hero-title">Cargando...</h1>
+                    <p class="hero__description reveal" id="hero-description">...</p>
+                    <a href="#projects" class="button reveal">Ver Proyectos</a>
+                </div>
+                <div class="hero__image-wrapper reveal">
+                    <img src="" alt="Arquitectura destacada" class="hero__img" id="hero-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <h2 class="section__title reveal">Proyectos Seleccionados</h2>
+                
+                <div class="projects__grid" id="projects-grid">
+                    <!-- Dinámico -->
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="about__container container grid">
+                <div class="about__data reveal">
+                    <h2 class="section__title" id="about-title">Cargando...</h2>
+                    <p class="about__description" id="about-description">...</p>
+                    <p class="about__philosophy" id="about-philosophy">...</p>
+                </div>
+                <div class="about__image-wrapper reveal">
+                    <img src="" alt="Nuestro estudio" class="about__img" id="about-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="contact__container container reveal">
+                <h2 class="section__title">¿Tienes un proyecto en mente?</h2>
+                <p class="contact__description">Estamos listos para dar vida a tus ideas. Contáctanos para una consulta inicial.</p>
+                <div class="contact__info">
+                    <a href="mailto:hola@estudioa.com" class="button button--contact" id="contact-link">Escríbenos</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container container">
+            <div class="footer__content">
+                <a href="#" class="footer__logo">ESTUDIO<span>A</span></a>
+                <p class="footer__text">Arquitectura Minimalista & Diseño</p>
+            </div>
+            <div class="footer__social">
+                <a href="#" class="footer__social-link">Instagram</a>
+                <a href="#" class="footer__social-link">LinkedIn</a>
+                <a href="#" class="footer__social-link">Pinterest</a>
+            </div>
+            <p class="footer__copy">&#169; 2026 Estudio A. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="scripts/main.js"></script>
+</body>
+</html>
